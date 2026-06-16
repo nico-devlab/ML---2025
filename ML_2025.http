@@ -1,0 +1,6 @@
+@ML_2025_HostAddress = http://localhost:5184
+
+GET {{ML_2025_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

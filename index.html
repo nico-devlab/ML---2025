@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMentor AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CodeMentor AI - Monitor de Slides</h1>
+        <select id="lang">
+            <option value="JavaScript">JavaScript</option>
+            <option value="Python">Python</option>
+            <option value="SQL">SQL</option>
+            <option value="HTML">HTML</option>
+        </select>
+        
+        <div id="editor" contenteditable="true">Digite seu código aqui...</div>
+        
+        <button onclick="analisar()">Analisar Código</button>
+        
+        <div id="resultado"></div>
+        
+        <div id="feedback-container" style="display:none;">
+            <p>Essa correção baseada no slide foi útil para você?</p>
+            <button class="btn-feedback" onclick="enviarFeedback(true)">👍 Sim, ajudou</button>
+            <button class="btn-feedback btn-no" onclick="enviarFeedback(false)">👎 Não</button>
+        </div>
+
+        <h2>Histórico do Aluno</h2>
+        <div id="historico"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
